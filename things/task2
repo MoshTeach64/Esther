@@ -1,0 +1,77 @@
+Let’s now walk step-by-step through this **next task under Day 1–2**:
+
+---
+
+## ✅ Task: **Experiment with Styles** (Still under Day 1–2)
+
+### 🎯 Goal:
+
+Use your current HTML structure, and start **experimenting** with the following CSS properties:
+
+---
+
+### 💡 What to Practice:
+
+| Property           | What it Does                       | Example                     |
+| ------------------ | ---------------------------------- | --------------------------- |
+| `color`            | Changes text color                 | `color: green;`             |
+| `background-color` | Changes background color           | `background-color: yellow;` |
+| `font-size`        | Changes the size of the text       | `font-size: 24px;`          |
+| `font-weight`      | Makes text bold or light           | `font-weight: bold;`        |
+| `text-align`       | Aligns text to left, center, right | `text-align: center;`       |
+| `padding`          | Adds space inside an element       | `padding: 10px;`            |
+| `margin`           | Adds space outside an element      | `margin: 20px;`             |
+
+---
+
+### ✏️ Sample CSS to Try in `style.css`:
+
+```css
+/* Styling all paragraphs */
+p {
+  color: navy;
+  font-size: 18px;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+/* Styling a special ID */
+#main-title {
+  color: crimson;
+  font-size: 30px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+/* Styling a specific class */
+.highlight {
+  background-color: lightblue;
+  font-weight: bold;
+  border: 1px solid black;
+}
+```
+
+---
+
+### 🔧 Your Task Now:
+
+1. Use your previous HTML file or create a new one.
+2. Add a few different elements:
+
+   * Headings (`<h2>`)
+   * Paragraphs
+   * Divs or Spans (optional)
+3. **Use different classes and IDs**.
+4. Apply the CSS properties above in your stylesheet.
+
+---
+
+### ✅ What You’re Practicing:
+
+* Customizing fonts and layouts
+* Using class and ID selectors correctly
+* Becoming comfortable with spacing and sizing
+
+---
+
+Let me know once you’ve done this, and I’ll help you review your code, correct errors (if any), and move to the next mini-task under **Day 1–2** before we go to Day 3–4.

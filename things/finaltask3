@@ -1,0 +1,59 @@
+You're doing amazing — and I'm glad you're ready! 🎯
+
+---
+
+### ✅ **Final Challenge: Day 1–2 CSS Practice**
+
+This challenge will bring together **everything you've learned** so far:
+
+---
+
+### 🔧 **Challenge Instructions**
+
+1. **Create an HTML file** with:
+
+   * A centered `<h1>` for the title of your page.
+   * At least **3 `<p>` elements** (some normal, one with a special class like `.highlight`).
+   * A `<div>` with a unique ID (e.g., `#special-box`) containing a short sentence or quote.
+
+2. **In your CSS file**, apply:
+
+   * A **background color** to the `body`.
+   * A **font family** of your choice (like Arial, Verdana, or Georgia).
+   * Different **font sizes** for the `h1` and `p`.
+   * A **yellow background**, **padding**, and **margin** to `.highlight`.
+   * A **border** and **text alignment** to `#special-box`.
+   * Use **at least one of these**:
+
+     * `font-weight`
+     * `text-align`
+     * `color`
+
+---
+
+### 💡 Sample Output Preview (Just for Inspiration)
+
+| Element        | Style                                        |
+| -------------- | -------------------------------------------- |
+| `<h1>`         | Green text, 36px font, centered              |
+| `.highlight`   | Yellow background, 10px padding, 20px margin |
+| `#special-box` | Bordered quote, centered text                |
+| `body`         | Light gray background, Arial font            |
+
+---
+
+### 🚀 Optional Bonus
+
+Add a `<footer>` with a short note and style it differently (different background color, center-aligned).
+
+---
+
+### 📤 Once you're done:
+
+Paste your **HTML and CSS** here, and I’ll:
+
+* Review your code,
+* Give feedback,
+* Congratulate you on completing **Day 1–2** 🎉
+
+Take your time and have fun! Let’s gooo 💪

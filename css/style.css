@@ -1,0 +1,13 @@
+h1{
+    color: red
+}
+p{
+    color: blue;
+
+}
+.highlight{
+    background-color: yellow;
+}
+#main-title{
+    text-align: center;
+}

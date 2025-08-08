@@ -1,0 +1,204 @@
+Welcome to **Day 1–2** of your **CSS Mastery Journey**.
+You're about to build a strong foundation that will make everything else easier. Let's dive in!
+
+
+## ✅ **DAY 1–2 FOCUS: CSS Syntax + Selectors**
+
+---
+
+### ✅ 1. **What Is CSS?**
+
+**CSS (Cascading Style Sheets)** is used to style and layout web pages — including colors, fonts, spacing, and positioning.
+
+---
+
+### ✅ 2. **Basic CSS Syntax**
+
+```css
+selector {
+  property: value;
+}
+```
+
+🔹 **Selector** – targets the HTML element
+🔹 **Property** – what you want to change
+🔹 **Value** – the setting you want to apply
+
+📌 Example:
+
+```css
+h1 {
+  color: blue;
+  font-size: 32px;
+}
+```
+
+This targets all `<h1>` tags and makes their text blue and 32px in size.
+
+---
+
+### ✅ 3. **How to Link CSS to HTML**
+
+Inside your HTML `<head>`:
+
+```html
+<link rel="stylesheet" href="style.css">
+```
+
+OR using internal CSS:
+
+```html
+<style>
+  p {
+    color: green;
+  }
+</style>
+```
+
+---
+
+### ✅ 4. **CSS Selectors You Must Know**
+
+#### 🔹 a. **Element Selector**
+
+```css
+p {
+  color: red;
+}
+```
+
+Targets all `<p>` tags.
+
+#### 🔹 b. **Class Selector**
+
+```css
+.note {
+  font-weight: bold;
+}
+```
+
+Targets any element with `class="note"`
+HTML:
+
+```html
+<p class="note">Important text</p>
+```
+
+#### 🔹 c. **ID Selector**
+
+```css
+#title {
+  text-align: center;
+}
+```
+
+Targets element with `id="title"`
+HTML:
+
+```html
+<h1 id="title">Welcome</h1>
+```
+
+#### 🔹 d. **Group Selector**
+
+```css
+h1, h2, p {
+  margin-bottom: 10px;
+}
+```
+
+Targets multiple elements together.
+
+#### 🔹 e. **Descendant Selector**
+
+```css
+div p {
+  color: purple;
+}
+```
+
+Targets `<p>` inside a `<div>`
+
+---
+
+### ✅ 5. **Your First Practice Task**
+
+#### 🔨 Task:
+
+Create a simple HTML page and write CSS for the following:
+
+1. Make the `<h1>` text red.
+2. Make all `<p>` text blue.
+3. Add a class to `<p>` called `highlight` that changes the background to yellow.
+4. Add an ID to one heading and center it.
+
+#### 📁 File structure:
+
+```
+index.html
+style.css
+```
+
+---
+
+### ✅ Sample HTML (`index.html`)
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Day 1-2 CSS Practice</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1 id="main-title">My First CSS Page</h1>
+  <p>This is a normal paragraph.</p>
+  <p class="highlight">This paragraph is highlighted.</p>
+</body>
+</html>
+```
+
+### ✅ Sample CSS (`style.css`)
+
+```css
+h1 {
+  color: red;
+}
+
+p {
+  color: blue;
+}
+
+.highlight {
+  background-color: yellow;
+}
+
+#main-title {
+  text-align: center;
+}
+```
+
+---
+
+### 🧠 Summary
+
+| Selector   | Syntax          | Use case                      |
+| ---------- | --------------- | ----------------------------- |
+| Element    | `p {}`          | Style all `<p>` tags          |
+| Class      | `.className {}` | Style elements with a class   |
+| ID         | `#idName {}`    | Style a unique element        |
+| Grouping   | `h1, h2, p {}`  | Style multiple at once        |
+| Descendant | `div p {}`      | Style elements inside another |
+
+---
+
+### ✅ Your Next Steps:
+
+1. Create and test your HTML and CSS files.
+2. Try changing colors, font sizes, and spacing.
+3. Ask me questions if anything confuses you.
+
+---
+

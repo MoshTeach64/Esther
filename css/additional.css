@@ -1,0 +1,10 @@
+/*styling for paragraph observing css rules id before class*/
+#note{
+    color: rgb(190, 197, 190);
+}
+/*styling to observe how the spacing changes*/
+.par-note{
+    background-color: blue;
+    padding: 10px;
+    margin: 20px;
+}
